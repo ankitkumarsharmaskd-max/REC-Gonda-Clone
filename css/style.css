@@ -1,0 +1,180 @@
+.navbar {
+    background-color: maroon;
+    height: 90px;
+    width: 100%;
+}
+
+body {
+    background: url('images/image\ copy\ 5.png');
+    overflow-x: hidden;
+}
+
+.logo img {
+    width: 200px;
+    height: 150px;
+    margin-top: 50px;
+}
+
+.rec {
+    margin-top: 50px;
+
+}
+
+.rec h4 {
+    color: maroon;
+    font-weight: 100px;
+}
+
+.nav {
+    background-color: maroon;
+    margin-top: 10px;
+    height: 60PX;
+    display: flex;
+
+}
+
+.nav a {
+    text-decoration: none;
+    color: white;
+
+}
+
+.video {
+    width: 100px;
+}
+
+.man h2 {
+    color: maroon;
+    margin-top: 70px;
+}
+
+section {
+    background-color:maroon;
+    height: 500px;
+    margin-top: 20px;
+}
+
+.section h1 {
+    color: white;
+    text-align: center;
+    margin-top: 40px;
+}
+.hr {
+    width: 4rem;
+    text-align: center;
+    color: white;
+    height: 20px;
+    margin: 5px auto;
+}
+
+.card-img-top {
+    height: 150px;
+    width: 150px;
+    border-radius: 100%;
+    margin: 20px auto;
+    border-color: maroon;
+    border: 5px solid rgb(66, 10, 10);
+}
+
+.card-body h5{
+    color: maroon;
+    text-align: center ;
+}
+
+.card-body p {
+    text-align: center;
+    color: grey;
+    font-weight: bold;
+}
+
+.image{
+    height: 700px;
+}
+.image h1{
+    color: maroon;
+    margin: 30px auto;
+}
+
+.dir{
+    border: 1px dotted black;
+}
+
+.dir img{
+    height: 400px;
+    margin-left: 25px;
+}
+
+.dir h4{
+    color: maroon;
+    text-align: center;
+}
+
+.dir p{
+    color: grey;
+    font-weight: bold;
+    text-align: center;
+}
+
+.dear{
+    border: 1px dotted black;
+}
+.dear h5{
+    color: maroon;
+}
+.dear p{
+    line-height: 2.2;
+}
+
+.card-text{
+    color: maroon;
+}
+
+.hr1{
+    height: 10px; 
+    margin: 5px auto;
+     color: white; 
+     width: 400px;
+}
+
+.footer{
+    background-color: maroon;
+    height: 500px;
+}
+
+.list-unstyled a{
+    text-decoration: none;
+    color: white;
+    line-height: 2.5;
+}
+
+.ro{
+    height: 500px;
+}
+
+.btn{
+    background-color: maroon;
+    color: white;
+    border-radius: 50px;
+    margin-left: 65px;
+}
+
+.cs{
+    height: 205px;
+}
+
+.dt{
+    height: 70px;
+    width: 100%;
+    background-color:rgb(244, 232, 6);
+    border-radius: 5px;
+}
+.dt h4{
+    text-align: center;
+    
+}
+
+
+
+.tom{
+    text-align: center;
+}
