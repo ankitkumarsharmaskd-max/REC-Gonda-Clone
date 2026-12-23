@@ -1,57 +1,148 @@
-.navbar {
-    background-color: maroon;
-    height: 90px;
+
+/* ==============================
+   GLOBAL RESPONSIVE SETTINGS
+============================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
     width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
 }
 
 body {
-    background: url('images/image\ copy\ 5.png');
-    overflow-x: hidden;
+    background: url('images/image copy 5.png');
+    background-size: cover;
+    background-position: center;
 }
+
+/* ==============================
+   TOP NAVBAR
+============================== */
+
+.navbar {
+    background-color: maroon;
+    min-height: 90px;
+    width: 100%;
+}
+
+.navbar-brand {
+    font-size: 14px;
+}
+
+.navbar-nav {
+    margin-left: auto;
+    align-items: center;
+}
+
+.navbar-nav button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* ==============================
+   LOGO AND COLLEGE NAME
+============================== */
 
 .logo img {
     width: 200px;
     height: 150px;
     margin-top: 50px;
+    object-fit: contain;
+    max-width: 100%;
 }
 
 .rec {
     margin-top: 50px;
-
 }
 
 .rec h4 {
     color: maroon;
-    font-weight: 100px;
+    font-weight: 100;
 }
+
+.rec h5,
+.rec p {
+    overflow-wrap: break-word;
+}
+
+/* ==============================
+   MAIN NAVIGATION
+============================== */
 
 .nav {
     background-color: maroon;
     margin-top: 10px;
-    height: 60PX;
+    min-height: 60px;
+    height: auto;
     display: flex;
-
+    align-items: center;
+    flex-wrap: wrap;
 }
 
 .nav a {
     text-decoration: none;
     color: white;
-
+    padding: 10px 8px;
+    display: inline-block;
+    font-size: 13px;
 }
+
+/* ==============================
+   CAROUSEL
+============================== */
+
+.carousel img {
+    width: 100%;
+    height: auto;
+    max-height: 550px;
+    object-fit: cover;
+}
+
+/* ==============================
+   VIDEO SECTION
+============================== */
 
 .video {
-    width: 100px;
+    width: 100%;
 }
+
+.video video {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+/* ==============================
+   ABOUT SECTION
+============================== */
 
 .man h2 {
     color: maroon;
     margin-top: 70px;
 }
 
+.man p {
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* ==============================
+   COMMON SECTION
+============================== */
+
 section {
-    background-color:maroon;
-    height: 500px;
+    background-color: maroon;
+    min-height: 500px;
+    height: auto;
     margin-top: 20px;
+    padding: 30px 0;
 }
 
 .section h1 {
@@ -59,12 +150,21 @@ section {
     text-align: center;
     margin-top: 40px;
 }
+
 .hr {
     width: 4rem;
     text-align: center;
     color: white;
     height: 20px;
     margin: 5px auto;
+}
+
+/* ==============================
+   MENTORS CARDS
+============================== */
+
+.card {
+    max-width: 100%;
 }
 
 .card-img-top {
@@ -74,11 +174,12 @@ section {
     margin: 20px auto;
     border-color: maroon;
     border: 5px solid rgb(66, 10, 10);
+    object-fit: cover;
 }
 
-.card-body h5{
+.card-body h5 {
     color: maroon;
-    text-align: center ;
+    text-align: center;
 }
 
 .card-body p {
@@ -87,94 +188,578 @@ section {
     font-weight: bold;
 }
 
-.image{
-    height: 700px;
+/* ==============================
+   DIRECTOR MESSAGE
+============================== */
+
+.image {
+    min-height: 700px;
+    height: auto;
+    padding-bottom: 30px;
 }
-.image h1{
+
+.image h1 {
     color: maroon;
     margin: 30px auto;
 }
 
-.dir{
+.dir {
     border: 1px dotted black;
+    padding: 15px;
 }
 
-.dir img{
-    height: 400px;
-    margin-left: 25px;
+.dir img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    max-height: 400px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
 }
 
-.dir h4{
+.dir h4 {
     color: maroon;
     text-align: center;
+    margin-top: 15px;
 }
 
-.dir p{
+.dir p {
     color: grey;
     font-weight: bold;
     text-align: center;
 }
 
-.dear{
+.dear {
     border: 1px dotted black;
-}
-.dear h5{
-    color: maroon;
-}
-.dear p{
-    line-height: 2.2;
+    padding: 20px;
 }
 
-.card-text{
+.dear h5 {
     color: maroon;
 }
 
-.hr1{
-    height: 10px; 
+.dear p {
+    line-height: 2;
+    text-align: justify;
+}
+
+/* ==============================
+   FEATURES AND FACILITIES
+============================== */
+
+.hr1 {
+    height: 10px;
     margin: 5px auto;
-     color: white; 
-     width: 400px;
-}
-
-.footer{
-    background-color: maroon;
-    height: 500px;
-}
-
-.list-unstyled a{
-    text-decoration: none;
     color: white;
-    line-height: 2.5;
+    width: 400px;
+    max-width: 90%;
 }
 
-.ro{
-    height: 500px;
+.card-text {
+    color: maroon;
 }
 
-.btn{
+section .card img {
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+}
+
+/* ==============================
+   OUR COURSES
+============================== */
+
+.ro {
+    min-height: 500px;
+    height: auto;
+    padding-bottom: 40px;
+}
+
+.ro .card {
+    width: 100% !important;
+    height: auto;
+}
+
+.ro .card img {
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+}
+
+.cs {
+    height: 205px;
+}
+
+.btn {
     background-color: maroon;
     color: white;
     border-radius: 50px;
     margin-left: 65px;
 }
 
-.cs{
-    height: 205px;
-}
+/* ==============================
+   NOTICES AND EVENTS
+============================== */
 
-.dt{
-    height: 70px;
+.dt {
+    min-height: 70px;
+    height: auto;
     width: 100%;
-    background-color:rgb(244, 232, 6);
+    background-color: rgb(244, 232, 6);
     border-radius: 5px;
-}
-.dt h4{
-    text-align: center;
-    
+    padding: 15px 5px;
 }
 
-
-
-.tom{
+.dt h4 {
     text-align: center;
+    font-size: 20px;
+}
+
+.tom {
+    text-align: center;
+}
+
+/* ==============================
+   OWL CAROUSEL
+============================== */
+
+.owl-carousel .item img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+.footer {
+    background-color: maroon;
+    min-height: 500px;
+    height: auto;
+    padding-top: 20px;
+}
+
+.list-unstyled a {
+    text-decoration: none;
+    color: white;
+    line-height: 2.5;
+}
+
+.footer-bottom {
+    min-height: 80px;
+    height: auto !important;
+    padding: 15px;
+}
+
+.footer-bottom p {
+    text-align: center;
+}
+
+/* ==================================================
+   TABLET RESPONSIVE - 577px TO 992px
+================================================== */
+
+@media (min-width: 577px) and (max-width: 992px) {
+
+    .logo img {
+        width: 130px;
+        height: 120px;
+        margin-top: 25px;
+    }
+
+    .rec {
+        margin-top: 30px;
+    }
+
+    .rec h4 {
+        font-size: 18px;
+    }
+
+    .rec h5 {
+        font-size: 16px;
+    }
+
+    .rec p {
+        font-size: 12px;
+    }
+
+    .nav {
+        justify-content: center;
+    }
+
+    .nav a {
+        font-size: 11px;
+        padding: 8px 5px;
+    }
+
+    .man h2 {
+        margin-top: 20px;
+        font-size: 25px;
+    }
+
+    .video video {
+        width: 100%;
+    }
+
+    .section .card {
+        width: 100% !important;
+        margin-bottom: 20px;
+    }
+
+    .card-img-top {
+        width: 120px;
+        height: 120px;
+    }
+
+    .image {
+        min-height: auto;
+    }
+
+    .dir img {
+        height: 280px;
+    }
+
+    .dear p {
+        line-height: 1.7;
+        font-size: 14px;
+    }
+
+    .ro .card {
+        margin-bottom: 20px;
+    }
+
+    .ro .btn {
+        margin-left: 10px;
+    }
+
+    .footer {
+        padding-bottom: 20px;
+    }
+}
+
+/* ==================================================
+   MOBILE RESPONSIVE - UP TO 576px
+================================================== */
+
+@media (max-width: 576px) {
+
+    /* Navbar */
+
+    .navbar {
+        min-height: 65px;
+        padding: 10px;
+    }
+
+    .navbar-brand {
+        font-size: 11px;
+        white-space: normal;
+        max-width: 75%;
+    }
+
+    .navbar-toggler {
+        padding: 5px;
+        background-color: white;
+    }
+
+    .navbar-nav {
+        align-items: flex-start;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 5px;
+    }
+
+    /* Logo */
+
+    .logo {
+        text-align: center;
+    }
+
+    .logo img {
+        width: 110px;
+        height: 100px;
+        margin: 15px auto;
+    }
+
+    .rec {
+        margin-top: 10px;
+        text-align: center;
+    }
+
+    .rec h4 {
+        font-size: 17px;
+    }
+
+    .rec h5 {
+        font-size: 15px;
+    }
+
+    .rec p {
+        font-size: 12px;
+    }
+
+    /* Navigation */
+
+    .nav {
+        margin-top: 10px;
+        height: auto;
+        padding: 10px;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .nav .col-sm-12 {
+        margin: 0 !important;
+        padding: 0 5px;
+    }
+
+    .nav a {
+        font-size: 11px;
+        padding: 8px 5px;
+    }
+
+    /* Carousel */
+
+    .carousel img {
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .carousel-caption {
+        display: none;
+    }
+
+    /* About */
+
+    .man h2 {
+        margin-top: 10px;
+        font-size: 23px;
+        text-align: center;
+    }
+
+    .man p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .video {
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .video video {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Sections */
+
+    section {
+        min-height: auto;
+        padding: 25px 10px;
+    }
+
+    .section h1 {
+        margin-top: 15px;
+        font-size: 25px;
+    }
+
+    /* Mentor Cards */
+
+    .section .card {
+        width: 100% !important;
+        max-width: 320px;
+        margin: 15px auto;
+    }
+
+    .card-img-top {
+        width: 130px;
+        height: 130px;
+    }
+
+    /* Director */
+
+    .image {
+        min-height: auto;
+        height: auto;
+        padding: 15px;
+    }
+
+    .image h1 {
+        font-size: 25px;
+        text-align: center;
+    }
+
+    .dir {
+        margin-bottom: 15px;
+    }
+
+    .dir img {
+        width: 100%;
+        height: auto;
+        max-height: 350px;
+        margin: 10px auto;
+    }
+
+    .dir h4 {
+        font-size: 19px;
+    }
+
+    .dear {
+        padding: 15px;
+    }
+
+    .dear p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    /* Remove desktop manual line breaks */
+
+    .dear br {
+        display: none;
+    }
+
+    /* Features */
+
+    .hr1 {
+        width: 80%;
+    }
+
+    section .card {
+        width: 100% !important;
+        max-width: 350px;
+        margin: 15px auto;
+    }
+
+    section .card img {
+        height: 190px;
+        object-fit: cover;
+    }
+
+    /* Courses */
+
+    .ro {
+        min-height: auto;
+        padding: 20px 15px;
+    }
+
+    .ro h1 {
+        font-size: 26px;
+    }
+
+    .ro .card {
+        width: 100% !important;
+        max-width: 350px;
+        margin: 15px auto;
+    }
+
+    .ro .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .ro .btn {
+        margin: 10px auto;
+        display: block;
+        width: 130px;
+    }
+
+    /* Notices */
+
+    .dt {
+        padding: 15px 5px;
+    }
+
+    .dt h4 {
+        font-size: 17px;
+    }
+
+    /* Recent Activities */
+
+    .tom h1 {
+        font-size: 25px;
+    }
+
+    .owl-carousel .item img {
+        height: 200px;
+        object-fit: cover;
+    }
+
+    /* Footer */
+
+    .footer {
+        min-height: auto;
+        padding: 20px 15px;
+    }
+
+    .footer .row {
+        margin-top: 0 !important;
+    }
+
+    .footer .col-md-4,
+    .footer .col-md-2,
+    .footer .col-md-3 {
+        margin-top: 25px !important;
+    }
+
+    .footer h5 {
+        font-size: 17px;
+    }
+
+    .footer p,
+    .footer a {
+        font-size: 13px;
+    }
+
+    .footer-bottom {
+        margin-top: 20px !important;
+        padding: 15px 8px;
+    }
+
+    .footer-bottom p {
+        font-size: 11px;
+        line-height: 1.7;
+    }
+
+}
+
+/* ==================================================
+   SMALL MOBILE - UP TO 375px
+================================================== */
+
+@media (max-width: 375px) {
+
+    .rec h4 {
+        font-size: 15px;
+    }
+
+    .rec h5 {
+        font-size: 13px;
+    }
+
+    .nav a {
+        font-size: 10px;
+        padding: 6px 4px;
+    }
+
+    .man h2 {
+        font-size: 20px;
+    }
+
+    .section h1 {
+        font-size: 22px;
+    }
+
+    .image h1 {
+        font-size: 22px;
+    }
+
+    .dt h4 {
+        font-size: 15px;
+    }
+
 }
